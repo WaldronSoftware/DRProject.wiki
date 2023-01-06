@@ -1,4 +1,8 @@
 Using MapCheck is as simple as follows:
+
+![image](https://user-images.githubusercontent.com/97291056/211018999-928634a7-d897-44d8-b933-eaaf940019b4.png)
+
+
 * Register and create an account.
 
 ![image](https://user-images.githubusercontent.com/97291056/211008228-5b4fdbd2-8ef2-4784-b020-3905206b4796.png)
@@ -6,10 +10,11 @@ Using MapCheck is as simple as follows:
 * Pan to where you want to warn fellow road users.
 * Double click and select the event type and optionally add a description.
 
-![image](https://user-images.githubusercontent.com/97291056/211006434-1c8c522a-cac4-445f-ba04-ada9f3d0c013.png)
+![image](https://user-images.githubusercontent.com/97291056/211018813-0b782cd3-07b2-41e4-851f-df1c358d1117.png)
+
 
 * Add your warning to the map.
 
-![image](https://user-images.githubusercontent.com/97291056/211006576-75f503d6-685d-4657-ad12-567709ef8fb5.png)
+![image](https://user-images.githubusercontent.com/97291056/211018649-39ad2a81-07e4-41f0-a1c9-94031be14bc1.png)
 
 * If you pass by your warning again and notice it has been resolved, you or another user can remove your marker.
