@@ -1,1 +1,1 @@
-SafeZone by WaldronSoftware
+MapCheck by WaldronSoftware
