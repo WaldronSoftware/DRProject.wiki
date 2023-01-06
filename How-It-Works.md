@@ -1,4 +1,4 @@
-Using SafeZone is as simple as follows:
+Using MapCheck is as simple as follows:
 * Register and create an account.
 
 ![image](https://user-images.githubusercontent.com/97291056/211008228-5b4fdbd2-8ef2-4784-b020-3905206b4796.png)
